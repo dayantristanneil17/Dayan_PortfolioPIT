@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tristan Dayan Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+<nav>
+
+<h2 class="logo">Tantan<span>Dev</span></h2>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+
+<section id="home" class="home">
+
+<div class="home-content">
+
+<h1>Hi, I'm <span>Tristan Neil M. Dayan</span></h1>
+
+<h3>Curious Learner | Music Lover | Future Innovator</h3>
+
+<p>
+I enjoy exploring new ideas, learning new skills, and improving myself every day.
+</p>
+
+<a href="#about" class="btn">Discover More</a>
+
+</div>
+
+<div class="profile-photo">
+<img src="images/profile.jpg" alt="Portrait" style="width:250px;border-radius:15px;">
+</div>
+
+</section>
+
+
+
+<section id="gallery" class="section">
+
+<h2>Gallery:</h2>
+
+<div class="gallery-images" style="display:flex;gap:20px;flex-wrap:wrap;justify-content:center;">
+
+<img src="images/motorcycle.jpg" 
+alt="Ridezzz"
+style="width:300px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.3);">
+
+<img src="images/view.jpg" 
+alt="Best Views"
+style="width:300px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.3);">
+
+<img src="images/view1.jpg" 
+alt="Best Views"
+style="width:300px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.3);">
+
+<img src="images/view2.jpg" 
+alt="Best Views"
+style="width:300px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.3);">
+
+
+
+</div>
+
+</section>
+
+
+
+<section id="about" class="section">
+
+<h2>About Me:</h2>
+
+<p>
+
+My name is Tristan Neil M. Dayan, I am currently 21 years old. I enjoy playing guitar specifically bass guitar, exploring new places, and learning new things that help expand my knowledge and skills. I am naturally curious and like discovering new ideas, experiences, and opportunities for growth. I am also passionate about self-development and always strive to improve myself both personally and academically. I am currently a student who is focused on gaining knowledge, developing practical skills, and preparing for future career opportunities.
+My academic journey allows me to explore different fields, strengthen my problem-solving abilities, and build a strong foundation for my professional growth.
+I enjoy exploring the world around me. I love traveling to new places, climbing mountains, and experiencing nature. I value creating memorable moments through adventure, discovery, and meaningful experiences. 🌄✈️
+
+</p>
+
+</section>
+
+
+
+<section id="skills" class="section">
+
+<h2>My Skills:</h2>
+
+<div class="skill">
+
+<p>Playing Instruments</p>
+<div class="bar"><div class="progress p1"></div></div>
+
+<p>Using Machines</p>
+<div class="bar"><div class="progress p2"></div></div>
+
+<p>Basic Coding</p>
+<div class="bar"><div class="progress p3"></div></div>
+
+<p>CAD Design</p>
+<div class="bar"><div class="progress p4"></div></div>
+
+<p>Problem solving skills</p>
+<div class="bar"><div class="progress p4"></div></div>
+
+<p>Basic Programming skills</p>
+<div class="bar"><div class="progress p4"></div></div>
+
+<p>Teamwork and Collaboration</p>
+<div class="bar"><div class="progress p4"></div></div>
+
+</div>
+
+</section>
+
+
+
+<section id="education" class="section">
+
+<h2>Education:</h2>
+
+<div class="card">
+
+<h3>University of Science and Technology of Southern Philippines</h3>
+
+<p>
+Bachelor of Science in Manufacturing Engineering Technology
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="contact" class="section">
+
+<h2>Contact:</h2>
+
+<div class="contact-box">
+
+<p><b>Name:</b> Tristan Neil M. Dayan</p>
+<p><b>Email:</b> dayan.tristaneil04@gmail.com</p>
+<p><b>Facebook:</b> Tristan Neil Dayan</p>
+<p><b>Number#:</b> 09771051486</p>
+
+</div>
+
+</section>
+
+
+
+<footer>
+<p>© 2026 Tristan Neil M. Dayan Portfolio</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
